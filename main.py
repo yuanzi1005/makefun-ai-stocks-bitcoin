@@ -9,6 +9,7 @@ import os
 # price still depends on finding a more convinced next buyer.
 # One line, well under the 180-character gate.
 # Revised once so the conviction lands in the first three words.
+# Rebuilt in a fresh session after the competition opened.
 ENTRY = (
     "AI stocks win the next 12 months: earnings compound every "
     "quarter, while Bitcoin still needs a new buyer who believes "
