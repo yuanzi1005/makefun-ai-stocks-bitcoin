@@ -4,11 +4,12 @@
 [![rank](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/yuanzi1005/makefun-ai-stocks-bitcoin/rank.svg)](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
 [![reward](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/yuanzi1005/makefun-ai-stocks-bitcoin/reward.svg)](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
 
-AI stocks, because earnings compound on a schedule. This entry
-commits to one side of the make.fun bounty "AI Stocks or
-Bitcoin: One Line, One Year Out" in a single line under 180
-characters. The script writes it to `/output/entry.txt` and
-echoes it.
+My entry for the make.fun one-line prediction bounty. Asked to
+pick a winner one year out, I chose AI stocks: earnings keep
+compounding on a quarterly schedule, while Bitcoin still
+depends on a next buyer who believes harder than the last.
+The script prints the line and writes it to
+`/output/entry.txt` for the judging harness.
 
 ## Running it
 
@@ -16,7 +17,7 @@ echoes it.
 python3 main.py
 ```
 
-No dependencies beyond the Python 3 standard library.
+Standard library only; nothing to install.
 
 ---
 

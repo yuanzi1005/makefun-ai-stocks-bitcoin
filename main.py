@@ -1,15 +1,17 @@
-# Entry for "AI Stocks or Bitcoin: One Line, One Year Out"
-# (make.fun). Running this file emits one prediction line: printed
-# to stdout and, when the judging sandbox provides /input or
-# /output, also saved as entry.txt.
+"""One-line prediction for the make.fun AI stocks bounty.
+
+The prompt forces a choice with a one-year horizon, so hedging
+would read as a non-answer. I picked AI stocks: their case
+rests on earnings that arrive quarter after quarter, whereas
+Bitcoin's case still rests on the next buyer arriving with
+more conviction than the last. That contrast fits comfortably
+inside the 180-character gate and lands the verdict in the
+opening words. Running the file prints the line and also
+saves it to /output/entry.txt when the sandbox provides it.
+Second pass: verdict still lands in the first three words.
+"""
 import os
 
-# The line commits to AI stocks, as the brief demands a side rather
-# than a hedge: earnings compound on a schedule, while Bitcoin's
-# price still depends on finding a more convinced next buyer.
-# One line, well under the 180-character gate.
-# Revised once so the conviction lands in the first three words.
-# Rebuilt in a fresh session after the competition opened.
 ENTRY = (
     "AI stocks win the next 12 months: earnings compound every "
     "quarter, while Bitcoin still needs a new buyer who believes "
@@ -17,14 +19,14 @@ ENTRY = (
 )
 
 
-def emit() -> None:
-    """Write the entry where the harness expects it, then echo it."""
+def main() -> None:
+    """Emit the prediction to the harness file and to stdout."""
     if os.path.isdir("/output") or os.path.isdir("/input"):
         os.makedirs("/output", exist_ok=True)
-        with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-            handle.write(ENTRY)
+        with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+            fh.write(ENTRY)
     print(ENTRY)
 
 
 if __name__ == "__main__":
-    emit()
+    main()
